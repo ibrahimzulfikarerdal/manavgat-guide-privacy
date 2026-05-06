@@ -1,0 +1,1 @@
+# manavgat-guide-privacy
